@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ANBULOGAM Foundation | Sharing Love, Creating Hope</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --pink: #f5dce5;
+    --lavender: #e9e1f3;
+    --blue: #dcebf4;
+    --cream: #fff1d9;
+    --green: #e1eee3;
+    --dark: #493e50;
+    --purple: #90728f;
+    --rose: #c77f99;
+    --white: #ffffff;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--dark);
+    background: #fffdfb;
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+
+.topbar {
+    background: #dce8f2;
+    color: #5b607b;
+    text-align: center;
+    padding: 9px;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+
+header {
+    width: 100%;
+    background: white;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    max-width: 1250px;
+    margin: auto;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.logo img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    display: block;
+}
+
+.logo-text {
+    font-size: 23px;
+    font-weight: 800;
+    color: #a66e89;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+.logo-text span {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: #8a7b91;
+}
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-links a {
+    color: var(--dark);
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--rose);
+}
+
+.nav-button {
+    background: var(--rose);
+    color: white !important;
+    padding: 11px 22px;
+    border-radius: 30px;
+}
+
+.menu-btn {
+    display: none;
+    font-size: 27px;
+    border: none;
+    background: none;
+    color: var(--dark);
+}
+
+
+.hero {
+    min-height: 650px;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(47, 37, 52, 0.55),
+            rgba(47, 37, 52, 0.15)
+        ),
+        url("./images.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+}
+
+.hero-content {
+    max-width: 1250px;
+    width: 100%;
+    margin: auto;
+    padding: 50px 30px;
+    color: white;
+}
+
+.hero-content .small-title {
+    color: #f8dce8;
+    font-size: 14px;
+    letter-spacing: 4px;
+    font-weight: 600;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 6vw, 70px);
+    max-width: 700px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero p {
+    max-width: 570px;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--rose);
+    color: white;
+    padding: 14px 30px;
+    border-radius: 30px;
+    border: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #a96580;
+    transform: translateY(-3px);
+}
+
+.btn-white {
+    background: white;
+    color: #9d6882;
+    margin-left: 10px;
+}
+
+.btn-white:hover {
+    background: var(--pink);
+}
+
+/* COMMON SECTION */
+
+section {
+    scroll-margin-top: 85px;
+}
+
+.section {
+    padding: 85px 7%;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 45px;
+}
+
+.section-heading span {
+    color: var(--rose);
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 39px;
+    margin: 12px 0;
+    color: #65516b;
+}
+
+.section-heading p {
+    color: #817782;
+    font-size: 15px;
+}
+
+/* ABOUT SECTION */
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+    max-width: 1250px;
+    margin: auto;
+}
+
+.about-image img {
+    width: 100%;
+    height: 440px;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+.about-text span {
+    color: var(--rose);
+    font-weight: 700;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.about-text h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 39px;
+    line-height: 1.3;
+    margin: 15px 0;
+}
+
+.about-text p {
+    color: #817782;
+    margin-bottom: 20px;
+}
+
+/* VALUES SECTION */
+
+.values-section {
+    background: #f5edf7;
+}
+
+.cards {
+    max-width: 1250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    padding: 35px 25px;
+    background: white;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(70, 50, 70, 0.06);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card-icon {
+    width: 75px;
+    height: 75px;
+    margin: auto auto 20px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 35px;
+    background: var(--pink);
+}
+
+.card:nth-child(2) .card-icon {
+    background: var(--blue);
+}
+
+.card:nth-child(3) .card-icon {
+    background: var(--green);
+}
+
+.card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    margin-bottom: 12px;
+    color: #705b75;
+}
+
+.card p {
+    font-size: 14px;
+    color: #817782;
+}
+
+/* CAMPAIGN SECTION */
+
+.campaign {
+    background: #fffaf3;
+}
+
+.campaign-box {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.campaign-box img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+.campaign-text h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    margin: 15px 0;
+    color: #66536c;
+}
+
+.campaign-text p {
+    color: #817782;
+    margin-bottom: 20px;
+}
+
+.campaign-text ul {
+    margin: 20px 0 25px 20px;
+    color: #716675;
+}
+
+.campaign-text li {
+    margin-bottom: 8px;
+}
+
+/* IMPACT SECTION */
+
+.impact-section {
+    background: var(--blue);
+}
+
+.impact-grid {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.impact-card {
+    background: rgba(255,255,255,0.8);
+    padding: 35px;
+    text-align: center;
+    border-radius: 20px;
+}
+
+.impact-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    color: #8e718e;
+    margin-bottom: 10px;
+}
+
+/* GALLERY SECTION */
+
+.gallery-grid {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 18px;
+    transition: 0.3s;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.03);
+}
+
+/* CALL TO ACTION */
+
+.call-to-action {
+    text-align: center;
+    padding: 75px 20px;
+    background: linear-gradient(120deg, #f5dfe7, #eae3f4);
+}
+
+.call-to-action h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    color: #705b75;
+    margin-bottom: 15px;
+}
+
+.call-to-action p {
+    max-width: 650px;
+    margin: 0 auto 25px;
+    color: #746b78;
+}
+
+/* CONTACT SECTION */
+
+.contact-section {
+    background: #fffafc;
+}
+
+.contact-form {
+    max-width: 750px;
+    margin: auto;
+    padding: 40px;
+    background: white;
+    border-radius: 22px;
+    box-shadow: 0 8px 30px rgba(70,50,70,0.08);
+}
+
+.contact-form label {
+    display: block;
+    font-weight: 600;
+    margin: 15px 0 7px;
+    font-size: 14px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #eadfe8;
+    border-radius: 10px;
+    outline: none;
+    font-family: inherit;
+    background: #fffdfd;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: var(--rose);
+    box-shadow: 0 0 0 3px rgba(217,156,175,0.15);
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.form-message {
+    margin-top: 15px;
+    color: #58856a;
+    font-weight: 600;
+}
+
+/* FOOTER */
+
+footer {
+    background: #55485c;
+    color: white;
+    padding: 55px 7% 20px;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 40px;
+}
+
+.footer-content h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    margin-bottom: 15px;
+    color: #f6dce7;
+}
+
+.footer-content h4 {
+    margin-bottom: 15px;
+    color: #f6dce7;
+}
+
+.footer-content p,
+.footer-content a {
+    color: #e5dce7;
+    font-size: 13px;
+}
+
+.footer-content a {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.footer-content a:hover {
+    color: white;
+}
+
+.footer-bottom {
+    max-width: 1200px;
+    margin: 35px auto 0;
+    padding-top: 20px;
+    border-top: 1px solid #796e7c;
+    text-align: center;
+    color: #e5dce7;
+    font-size: 12px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media(max-width: 850px) {
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: white;
+        padding: 25px;
+        flex-direction: column;
+        align-items: flex-start;
+        box-shadow: 0 8px 15px rgba(0,0,0,0.08);
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .about,
+    .campaign-box {
+        grid-template-columns: 1fr;
+    }
+
+    .cards,
+    .impact-grid,
+    .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .hero {
+        min-height: 560px;
+    }
+}
+
+@media(max-width: 550px) {
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .cards,
+    .impact-grid,
+    .gallery-grid,
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2,
+    .about-text h2,
+    .campaign-text h2 {
+        font-size: 30px;
+    }
+
+    .about-image img,
+    .campaign-box img {
+        height: 280px;
+    }
+
+    .contact-form {
+        padding: 22px;
+    }
+
+    .btn-white {
+        margin: 12px 0 0;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div class="topbar">
+    WELCOME TO ANBULOGAM FOUNDATION | SHARING LOVE, CREATING HOPE
+</div>
+
+<header>
+    <div class="navbar">
+
+        <a href="index.html" class="logo">
+            <img src="d:\AnbuLogam\logo.png" alt="ANBULOGAM Logo">
+
+            <div class="logo-text">
+                ANBULOGAM
+                <span>FOUNDATION</span>
+            </div>
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="aboutus.html">About Us</a>
+            <a href="ourcampaign.html">Our Campaign</a>
+            <a href="gallery.html">Gallery</a>
+        </nav>
+
+    </div>
+</header>
+
+<!-- HOME SECTION -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <div class="small-title">
+            LOVE • CARE • SHARE
+        </div>
+
+        <h1>
+            Every Child Deserves a Brighter Future
+        </h1>
+
+        <p>
+            A little kindness can bring a big smile.
+            Join ANBULOGAM Foundation in spreading awareness
+            about healthy food, care and better opportunities
+            for children in need.
+        </p>
+
+        <a href="#campaign" class="btn">
+            Explore Our Campaign
+        </a>
+
+        </a>
+
+    </div>
+
+</section>
+
+<!-- ABOUT SECTION -->
+
+<section class="section" id="about">
+
+    <div class="about">
+
+        <div class="about-image">
+            <img
+                src="d:\AnbuLogam\woman-holding-childs-hand.webp"
+                alt="Healthy food"
+            >
+        </div>
+
+        <div class="about-text">
+
+            <span>ABOUT OUR FOUNDATION</span>
+
+            <h2>
+                Together, We Can Create a World Full of Hope
+            </h2>
+
+            <p>
+                ANBULOGAM Foundation is a social awareness initiative
+                created to highlight the importance of providing Education,
+                Healthy food, Care and support for orphanage children.
+            </p>
+
+            <p>
+                We believe every child deserves nutritious meals,
+                happiness, education and opportunities to achieve
+                their dreams.
+            </p>
+
+            <a href="#campaign" class="btn">
+                Discover Our Mission
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- VALUES SECTION -->
+
+<section class="section values-section">
+
+    <div class="section-heading">
+
+        <span>OUR VALUES</span>
+
+        <h2>What We Believe In</h2>
+
+        <p>
+            Every small act of kindness can make a meaningful
+            difference in a child's life.
+        </p>
+
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <div class="card-icon">🍎</div>
+
+            <h3>Healthy Food</h3>
+
+            <p>
+                Promoting nutritious meals and healthy food
+                habits for children's growth.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <div class="card-icon">💗</div>
+
+            <h3>Love and Care</h3>
+
+            <p>
+                Encouraging kindness, compassion and support
+                for every child.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <div class="card-icon">🌈</div>
+
+            <h3>Bright Future</h3>
+
+            <p>
+                Inspiring hope and opportunities for children
+                to follow their dreams.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CAMPAIGN SECTION -->
+
+<section class="section campaign" id="campaign">
+
+    <div class="section-heading">
+
+        <span>OUR SPECIAL INITIATIVE</span>
+
+        <h2>Feed a Dream, Nourish a Future</h2>
+
+        <p>
+            Healthy food is an important part of every child's
+            growth and development.
+        </p>
+
+    </div>
+
+    <div class="campaign-box">
+
+        <img
+            src="d:\AnbuLogam\orphanage meals.jpg"
+                      alt="Nutritious healthy meal"
+        >
+
+        <div class="campaign-text">
+
+            <h2>
+                Every Meal Matters
+            </h2>
+
+            <p>
+                Our food awareness campaign focuses on the
+                importance of nutritious meals for children
+                living in orphanages and care settings.
+            </p>
+
+            <ul>
+                <li>Promoting balanced and healthy meals</li>
+                <li>Creating awareness about child nutrition</li>
+                <li>Encouraging community participation</li>
+                <li>Sharing kindness and hope</li>
+            </ul>
+
+            <p id="supportMessage"></p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- IMPACT SECTION -->
+
+<section class="section impact-section">
+
+    <div class="section-heading">
+
+        <span>OUR PURPOSE</span>
+
+        <h2>Small Actions Create Big Smiles</h2>
+
+        <p>
+            Our initiative aims to promote awareness and
+            responsible community support.
+        </p>
+
+    </div>
+
+    <div class="impact-grid">
+
+        <div class="impact-card">
+            <h3>Nutritious Meals</h3>
+            <p>
+                Encourage awareness about healthy and balanced food.
+            </p>
+        </div>
+
+        <div class="impact-card">
+            <h3>Child Development</h3>
+            <p>
+                Highlight the role of nutrition in children's growth.
+            </p>
+        </div>
+
+        <div class="impact-card">
+            <h3>Community Care</h3>
+            <p>
+                Inspire people to learn about responsible ways to help.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CALL TO ACTION -->
+
+<section class="call-to-action">
+
+    <h2>
+        Be the Reason for a Smile
+    </h2>
+
+    <p>
+        Kindness has the power to change lives.
+        Join our awareness initiative and help spread
+        the message of care, nutrition and hope.
+    </p>
+
+    <a href="#contact" class="btn">
+        Get Involved
+    </a>
+
+</section>
+
+<!-- CONTACT SECTION -->
+
+<section class="section contact-section" id="contact">
+
+    <div class="section-heading">
+
+        <span>GET IN TOUCH</span>
+
+        <h2>Contact ANBULOGAM Foundation</h2>
+
+        <p>
+            Have a question or suggestion?
+            We would love to hear from you.
+        </p>
+
+    </div>
+
+    <form class="contact-form" id="contactForm">
+
+        <label for="name">Your Name</label>
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Enter your name"
+            required
+        >
+
+        <label for="email">Email Address</label>
+
+        <input
+            type="email"
+            id="email"
+            placeholder="Enter your email"
+            required
+        >
+
+        <label for="subject">Mobile number</label>
+
+        <input
+            type="number"
+            id="contact no"
+            placeholder="Enter your mobile number"
+            required
+        >
+
+        <label for="message">Your Feedback</label>
+
+        <textarea
+            id="message"
+            rows="5"
+            placeholder="Write your message here"
+            required
+        ></textarea>
+
+        <button type="submit" class="btn">
+            Send 
+        </button>
+
+        <p class="form-message" id="formMessage"></p>
+
+    </form>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer-content">
+
+        <div>
+            <h3>ANBULOGAM Foundation</h3>
+
+            <p>
+                Sharing love, creating hope and spreading
+                awareness for a brighter future.
+            </p>
+        </div>
+
+        <div>
+            <h4>Our Focus</h4>
+
+            <p>Healthy Food</p>
+            <p>Education</p>
+            <p>Love and Care</p>
+            <p>Community Support</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 ANBULOGAM Foundation.
+            All Rights Reserved.
+        </p>
+
+        <p>
+            Fictional academic project. No real donations are accepted.
+        </p>
+
+    </div>
+
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+/* MOBILE MENU */
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", function() {
+
+    navLinks.classList.toggle("show");
+
+    menuBtn.textContent =
+        navLinks.classList.contains("show") ? "✕" : "☰";
+
+});
+
+document.querySelectorAll(".nav-links a").forEach(function(link) {
+
+    link.addEventListener("click", function() {
+
+        navLinks.classList.remove("show");
+        menuBtn.textContent = "☰";
+
+    });
+
+});
+
+
+/* SUPPORT BUTTON */
+
+document.getElementById("supportBtn").addEventListener("click", function() {
+
+    document.getElementById("supportMessage").textContent =
+        "Thank you for your kindness! This is an academic demonstration. No real donations are accepted.";
+
+});
+
+
+/* CONTACT FORM */
+
+document.getElementById("contactForm").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const name = document.getElementById("name").value.trim();
+
+    document.getElementById("formMessage").textContent =
+        "Thank you, " + name +
+        "! This is a demo form. Your message has not been sent or stored.";
+
+    this.reset();
+
+});
+
+</script>
+
+</body>
+</html>

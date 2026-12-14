@@ -1,0 +1,678 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>About Us | ANBULOGAM Foundation</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fffafc;
+    color: #65516b;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* NAVIGATION */
+
+header {
+    background: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+}
+
+.navbar {
+    max-width: 1300px;
+    min-height: 90px;
+    margin: auto;
+    padding: 10px 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.logo img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.logo-text {
+    font-size: 22px;
+    font-weight: 800;
+    color: #a66e89;
+    line-height: 1.2;
+}
+
+.logo-text span {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: #8a7b91;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #514653;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #c77f99;
+}
+
+.nav-links a.active {
+    border-bottom: 2px solid #c77f99;
+    padding-bottom: 7px;
+}
+
+.nav-button {
+    background: #c77f99;
+    color: white !important;
+    padding: 13px 25px;
+    border-radius: 30px;
+}
+
+.nav-button:hover {
+    background: #a66e89;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 27px;
+    color: #a66e89;
+    cursor: pointer;
+}
+
+
+/* ABOUT HEADING */
+
+.about-hero {
+    padding: 55px 0 0;
+    background: #fffafc;
+}
+
+.about-heading {
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.about-heading span {
+    color: #c77f99;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.about-heading h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    color: #65516b;
+    margin: 12px 0;
+}
+
+.about-heading p {
+    color: #817782;
+    font-size: 15px;
+}
+
+.about-hero-image {
+    width: 90%;
+    height: 390px;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 0 0 25px 25px;
+}
+
+.about-hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* ABOUT DESCRIPTION */
+
+.about-description {
+    max-width: 1250px;
+    margin: auto;
+    padding: 75px 7%;
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 55px;
+}
+
+.about-label {
+    border-left: 5px solid #d49bb0;
+    padding-left: 20px;
+}
+
+.about-label span {
+    color: #c77f99;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.about-label h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    color: #65516b;
+    margin-top: 15px;
+    line-height: 1.4;
+}
+
+.about-paragraphs p {
+    font-size: 15px;
+    line-height: 2;
+    color: #77717a;
+    margin-bottom: 17px;
+    text-align: justify;
+}
+
+
+/* SECTION HEADINGS */
+
+.section-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 45px;
+}
+
+.section-heading span {
+    color: #c77f99;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    color: #65516b;
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: #817782;
+    font-size: 14px;
+}
+
+
+/* MISSION AND VISION */
+
+.mission-vision {
+    padding: 80px 7%;
+    background: #f5edf7;
+}
+
+.mission-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.mission-card {
+    background: white;
+    padding: 40px 30px;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(70,50,70,0.05);
+    transition: 0.3s;
+}
+
+.mission-card:hover {
+    transform: translateY(-7px);
+}
+
+.mission-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.mission-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: #8e718e;
+    font-size: 26px;
+    margin-bottom: 12px;
+}
+
+.mission-card p {
+    color: #817782;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* CORE VALUES */
+
+.about-values {
+    padding: 80px 7%;
+    background: #fffaf3;
+}
+
+.values-grid {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.value-card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(70,50,70,0.06);
+    transition: 0.3s;
+}
+
+.value-card:hover {
+    transform: translateY(-7px);
+}
+
+.value-card div {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.value-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: #8e718e;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.value-card p {
+    color: #817782;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* CLOSING SECTION */
+
+.about-closing {
+    padding: 75px 20px;
+    text-align: center;
+    background: linear-gradient(
+        120deg,
+        #f5dce5,
+        #e9e1f3,
+        #dcebf4
+    );
+}
+
+.about-closing h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 37px;
+    color: #705b75;
+    margin-bottom: 15px;
+}
+
+.about-closing p {
+    color: #746b78;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #c77f99;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #a66e89;
+    transform: translateY(-3px);
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #65516b;
+    color: white;
+    padding: 55px 7% 20px;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 40px;
+}
+
+.footer-content h3,
+.footer-content h4 {
+    margin-bottom: 18px;
+}
+
+.footer-content p {
+    font-size: 13px;
+    color: #eadfea;
+    line-height: 1.8;
+    margin-bottom: 8px;
+}
+
+.footer-content a {
+    display: block;
+    color: #eadfea;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.footer-content a:hover {
+    color: #f5dce5;
+}
+
+.footer-bottom {
+    max-width: 1200px;
+    margin: 35px auto 0;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #eadfea;
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media(max-width: 900px) {
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 90px;
+        left: 0;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        align-items: center;
+        padding: 25px;
+        gap: 22px;
+        box-shadow: 0 8px 15px rgba(0,0,0,0.08);
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .about-description {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .values-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(max-width: 550px) {
+
+    .navbar {
+        padding: 10px 18px;
+    }
+
+    .logo img {
+        width: 48px;
+        height: 48px;
+    }
+
+    .logo-text {
+        font-size: 17px;
+    }
+
+    .about-heading h1 {
+        font-size: 34px;
+    }
+
+    .about-hero-image {
+        width: 92%;
+        height: 230px;
+    }
+
+    .mission-grid,
+    .values-grid,
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2,
+    .about-closing h2 {
+        font-size: 29px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION BAR -->
+
+<header>
+    <div class="navbar">
+
+        <a href="index.html" class="logo">
+            <img src="logo.png" alt="ANBULOGAM Logo">
+
+            <div class="logo-text">
+                ANBULOGAM
+                <span>FOUNDATION</span>
+            </div>
+        </a>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="aboutus.html" class="active">About Us</a>
+            <a href="ourcampaign.html">Our Campaign</a>
+            <a href="gallery.html">Gallery</a>
+        </nav>
+
+    </div>
+</header>
+
+
+<!-- ABOUT HEADING -->
+
+<section class="about-hero">
+
+    <div class="about-heading">
+        <span>LOVE • CARE • SHARE</span>
+
+        <h1>About Our Foundation</h1>
+
+        <p>
+            Building Hope, Sharing Happiness and
+            Creating Brighter Futures
+        </p>
+    </div>
+
+    <div class="about-hero-image">
+
+        <img
+            src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1400&q=85"
+            alt="Children learning and spending time together">
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT DESCRIPTION -->
+
+<section class="about-description">
+
+    <div class="about-label">
+
+        <span>OUR STORY</span>
+
+        <h2>A Foundation Built on Love and Kindness</h2>
+
+    </div>
+
+    <div class="about-paragraphs">
+
+        <p>
+            ANBULOGAM Foundation is a social awareness initiative
+            created with the purpose of highlighting the importance
+            of love, care, nutrition and opportunities for children
+            in need.
+        </p>
+
+        <p>
+            We believe that every child deserves a happy childhood,
+            nutritious food, quality education and a safe environment
+            where they can grow with confidence and dignity.
+        </p>
+
+        <p>
+            Our initiative focuses on creating awareness about
+            children's basic needs and encouraging people to understand
+            the value of kindness, compassion and community support.
+        </p>
+
+        <p>
+            Through our campaigns and awareness activities, we aim
+            to inspire individuals to contribute positively towards
+            a society where every child gets the opportunity to
+            dream, learn and build a better future.
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer-content">
+
+        <div>
+
+            <h3>ANBULOGAM Foundation</h3>
+
+            <p>
+                Sharing love, creating hope and spreading
+                awareness for a brighter future.
+            </p>
+
+        </div>
+
+        <div>
+
+        <div>
+
+            <h4>Our Focus</h4>
+
+            <p>Healthy Food</p>
+            <p>Child Nutrition</p>
+            <p>Love and Care</p>
+            <p>Community Support</p>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>© 2026 ANBULOGAM Foundation. All Rights Reserved.</p>
+
+        <p>
+            Fictional academic project. No real donations are accepted.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", function() {
+
+    navLinks.classList.toggle("show");
+
+    menuBtn.textContent =
+        navLinks.classList.contains("show") ? "✕" : "☰";
+
+});
+
+document.querySelectorAll(".nav-links a").forEach(function(link) {
+
+    link.addEventListener("click", function() {
+
+        navLinks.classList.remove("show");
+        menuBtn.textContent = "☰";
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
